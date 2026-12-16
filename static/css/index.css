@@ -12,7 +12,7 @@ h1 {
 
 img {
     display: flex;
-    max-width: 50%;
+    max-width: 30%;
     margin: 5px auto;
 }
 
@@ -22,26 +22,26 @@ header {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-.body-index {
-    background-image: url();
+p {
+    margin: 0%;
+    padding: 0%;
+    font-size: 30px;
+    box-sizing: border-box;
+    text-align: center;
 }
 
-.body-sobre {
-    background-image: url();
+footer {
+    margin: 0%;
+    padding: 0%;
+    font-size: 30px;
+    box-sizing: border-box;
+    text-align: center;
 }
 
-.body-servicos {
-    background-image: url();
-}
-
-.body-portfolio {
-    background-image: url();
-}
-
-.body-equipe {
-    background-image: url();
-}
-
-.body-contato {
-    background-image: url();
+body {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-image: url(../img/bg.png);
 }
