@@ -9,3 +9,39 @@ h1 {
     font-size: 40px;
     font-family: Arial, Helvetica, sans-serif;
 }
+
+img {
+    display: flex;
+    max-width: 50%;
+    margin: 5px auto;
+}
+
+header {
+    text-align: center;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.body-index {
+    background-image: url();
+}
+
+.body-sobre {
+    background-image: url();
+}
+
+.body-servicos {
+    background-image: url();
+}
+
+.body-portfolio {
+    background-image: url();
+}
+
+.body-equipe {
+    background-image: url();
+}
+
+.body-contato {
+    background-image: url();
+}
