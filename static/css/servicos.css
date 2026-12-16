@@ -4,6 +4,12 @@
     box-sizing: border-box;
 }
 
+img {
+    display: flex;
+    max-width: 30%;
+    margin: 5px auto;
+}
+
 h1 {
     text-align: center;
     font-size: 15px;
